@@ -1,0 +1,9 @@
+/target/
+/.env
+/.env.*
+!/examples/.env.blank
+/config.toml
+/*.db
+/*.db-shm
+/*.db-wal
+.DS_Store

@@ -1,0 +1,36 @@
+[app]
+convert_symbols = true
+# dry_run = true
+# max_qty = 5
+# max_order_age_secs = 30
+
+[input]
+mode = "tail"
+# Path to an existing JSONL trade log file produced by the other system
+path = "/path/to/live_trades.jsonl"
+# Optional: also accept stdin / TCP for manual testing
+# tcp_listen = "127.0.0.1:9001"
+# stdin = true
+
+[accounts]
+ids = ["ACCOUNT-1", "ACCOUNT-2"]
+# exclude = ["ACCOUNT-2"]
+
+[rithmic]
+# env: live | demo | test
+env = "test"
+# system = "Rithmic Test"
+# credentials_file = "/path/to/rithmic.toml"
+# user = "..."           # or set RITHMIC_USER in .env
+# password = "..."       # or set RITHMIC_PASSWORD in .env
+# fcm_id = "..."         # or set RITHMIC_FCM_ID in .env
+# ib_id = "..."          # or set RITHMIC_IB_ID in .env
+# url = "wss://rituz00100.rithmic.com:443"
+# alt_url = "wss://rituz00100.rithmic.com:443"
+# account_id = "..."
+
+[spool]
+# db_path = "spool.db"
+# max_attempts = 10
+# retry_base_secs = 2
+# retry_max_secs = 60
